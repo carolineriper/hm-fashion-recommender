@@ -1,0 +1,32 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+.env
+.kaggle/
+kaggle.json
+/data/raw/*
+/data/processed/*
+/outputs/embeddings/*
+/outputs/metrics/*
+/outputs/figures/*
+!/data/raw/.gitkeep
+!/data/processed/.gitkeep
+!/outputs/embeddings/.gitkeep
+!/outputs/metrics/.gitkeep
+!/outputs/figures/.gitkeep
+
+# Покупки, фото и массивы признаков остаются локально
+*.npz
+*.npy
+.vscode/
+
+# Агрегаты экспериментов для чтения результатов
+!/outputs/metrics/onehot_validation.csv
+!/outputs/metrics/tfidf_validation.csv
+!/outputs/metrics/hybrid_validation.csv
+!/outputs/metrics/time_weighted_validation.csv
+!/outputs/metrics/multimodal_pilot_validation.csv
+!/outputs/metrics/clip_repeat_analysis.csv
+!/outputs/metrics/final_test_metrics.csv
